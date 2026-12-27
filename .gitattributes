@@ -1,0 +1,57 @@
+# Let Git detect text files and normalize them in the repository.
+* text=auto
+
+# Common source/config/documentation formats are text.
+*.py text
+*.pyi text
+*.js text
+*.mjs text
+*.cjs text
+*.ts text
+*.tsx text
+*.jsx text
+*.json text
+*.jsonc text
+*.yaml text
+*.yml text
+*.toml text
+*.ini text
+*.cfg text
+*.sh text
+*.bash text
+*.zsh text
+*.ps1 text
+*.bat text
+*.cmd text
+*.md text
+*.rst text
+*.txt text
+*.html text
+*.css text
+*.scss text
+*.svg text
+*.xml text
+*.patch text
+*.diff text
+
+# Binary assets and generated executables.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.icns binary
+*.pdf binary
+*.zip binary
+*.gz binary
+*.tar binary
+*.dylib binary
+*.so binary
+*.dll binary
+*.exe binary
+*.class binary
+*.jar binary
+*.wasm binary
+*.snap binary
+*.vsix binary
